@@ -1,0 +1,947 @@
+
+/* ========================================
+   RESPONSIVE CSS
+   Real Estate Website
+======================================== */
+
+
+/* ========================================
+   LARGE LAPTOP
+   1200px
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .container {
+        max-width: 960px;
+    }
+
+    /* Header */
+
+    .menu {
+        gap: 12px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .menu li a {
+        font-size: 11px;
+    }
+
+    /* Banner */
+
+    .banner-part {
+        padding: 60px 0;
+    }
+
+    .banner-content h1 {
+        font-size: 42px;
+    }
+
+    /* Property Cards */
+
+    .property-card {
+        margin-bottom: 20px;
+    }
+
+    /* Projects */
+
+    .project-section {
+        padding: 60px 0;
+    }
+
+}
+
+
+/* ========================================
+   TABLET
+   991px
+======================================== */
+
+@media (max-width: 991px) {
+
+    /* Header */
+
+    .header-part {
+        padding: 20px 0;
+    }
+
+    .logo-part {
+        gap: 10px;
+    }
+
+    .logo-part h4 {
+        font-size: 16px;
+    }
+
+    .country-btn {
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu li a {
+        font-size: 11px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .header-right i {
+        font-size: 17px;
+    }
+
+
+    /* Banner */
+
+    .banner-part {
+        padding: 50px 0;
+    }
+
+    .banner-content h1 {
+        font-size: 36px;
+    }
+
+    .banner-content p {
+        font-size: 16px;
+    }
+
+    .banner-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Search Box */
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box .search-button {
+        font-size: 12px;
+        padding: 12px 15px;
+    }
+
+
+    /* Explore Services */
+
+    .services-section {
+        padding: 50px 0;
+    }
+
+    .services-section h2 {
+        font-size: 28px;
+    }
+
+    .service-card {
+        margin-bottom: 20px;
+    }
+
+
+    /* About Section */
+
+    .about-section {
+        padding: 50px 0;
+    }
+
+    .about-section h2 {
+        font-size: 28px;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Property Categories */
+
+    .property-category {
+        margin-bottom: 20px;
+    }
+
+    .property-category img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Property Cards */
+
+    .property-section {
+        padding: 50px 0;
+    }
+
+    .property-card {
+        margin-bottom: 25px;
+    }
+
+    .property-card img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Calculate Property */
+
+    .calculate-section {
+        padding: 50px 0;
+    }
+
+    .calculate-section h2 {
+        font-size: 28px;
+    }
+
+    .calculate-image img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* High Demand Projects */
+
+    .project-section {
+        padding: 50px 0;
+    }
+
+    .project-content {
+        width: 100%;
+    }
+
+    .project-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .project-banner {
+        margin-top: 25px;
+    }
+
+
+    /* Agents */
+
+    .agent-card {
+        margin-bottom: 25px;
+    }
+
+    .agent-card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Sell Property */
+
+    .sell-property {
+        padding: 35px 25px;
+    }
+
+    .sell-property h2 {
+        font-size: 28px;
+    }
+
+    .sell-property img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Partners */
+
+    .partners-section {
+        padding: 40px 0;
+    }
+
+    .partners-section img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Footer */
+
+    .footer-part {
+        padding: 35px 0 0;
+    }
+
+    .footer-links {
+        margin-bottom: 25px;
+    }
+
+    .app-download {
+        width: 95%;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+   767px
+======================================== */
+
+@media (max-width: 767px) {
+
+    /* Common */
+
+    .container {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+
+    /* Header */
+
+    .header-part {
+        padding: 15px 0;
+    }
+
+    .logo-part {
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+
+    .logo-part h4 {
+        font-size: 17px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 15px;
+    }
+
+    .menu li a {
+        font-size: 11px;
+    }
+
+    .header-right {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .header-right button {
+        font-size: 11px;
+    }
+
+
+    /* Banner */
+
+    .banner-part {
+        padding: 35px 0;
+    }
+
+    .banner-content {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .banner-content h1 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .banner-image {
+        text-align: center;
+    }
+
+    .banner-image img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Search Box */
+
+    .search-box {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .search-tabs {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .search-tabs button {
+        font-size: 12px;
+    }
+
+    .search-fields {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-fields select,
+    .search-fields input {
+        width: 100%;
+    }
+
+    .search-box .search-button {
+        width: 100%;
+        font-size: 13px;
+    }
+
+
+    /* Explore Services */
+
+    .services-section {
+        padding: 40px 0;
+    }
+
+    .services-section h2 {
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .service-card {
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+
+    .service-card h3 {
+        font-size: 17px;
+    }
+
+    .service-card p {
+        font-size: 13px;
+    }
+
+    .service-card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .service-banner {
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+
+    /* About Section */
+
+    .about-section {
+        padding: 40px 0;
+    }
+
+    .about-image {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-content h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .about-content p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .about-content ul {
+        padding-left: 18px;
+    }
+
+    .about-content ul li {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+
+    /* Property Categories */
+
+    .category-section {
+        padding: 40px 0;
+    }
+
+    .category-section h2 {
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .property-category {
+        margin-bottom: 20px;
+    }
+
+    .property-category img {
+        width: 100%;
+        height: auto;
+    }
+
+    .property-category h3 {
+        font-size: 22px;
+    }
+
+
+    /* Property Cards */
+
+    .property-section {
+        padding: 40px 0;
+    }
+
+    .property-section h2 {
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .property-card {
+        margin-bottom: 25px;
+    }
+
+    .property-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .property-card h3 {
+        font-size: 16px;
+    }
+
+    .property-card p {
+        font-size: 12px;
+    }
+
+    .property-card .price {
+        font-size: 22px;
+    }
+
+
+    /* Calculate Property */
+
+    .calculate-section {
+        padding: 40px 0;
+    }
+
+    .calculate-content {
+        margin-bottom: 25px;
+    }
+
+    .calculate-content h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .calculate-content p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .calculate-image {
+        text-align: center;
+    }
+
+    .calculate-image img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* High Demand Projects */
+
+    .project-section {
+        padding: 40px 0;
+    }
+
+    .project-section h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .project-content {
+        width: 100%;
+    }
+
+    .project-card {
+        margin-bottom: 25px;
+    }
+
+    .project-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .project-card h3 {
+        font-size: 16px;
+    }
+
+    .project-card p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .project-banner {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .project-banner img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Top Agents */
+
+    .agents-section {
+        padding: 40px 0;
+    }
+
+    .agents-section h2 {
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .agent-card {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .agent-card img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+    }
+
+    .agent-card h3 {
+        font-size: 16px;
+    }
+
+    .agent-card p {
+        font-size: 12px;
+    }
+
+
+    /* Sell Property */
+
+    .sell-property {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .sell-property h2 {
+        font-size: 25px;
+    }
+
+    .sell-property p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .sell-property img {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .sell-property button {
+        font-size: 12px;
+    }
+
+
+    /* Partners */
+
+    .partners-section {
+        padding: 35px 0;
+    }
+
+    .partners-section h2 {
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .partners-section .row {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .partners-section img {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+
+    /* Footer */
+
+    .footer-part {
+        padding: 30px 0 0;
+    }
+
+    .footer-links {
+        margin-bottom: 25px;
+    }
+
+    .footer-links h4 {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .footer-links ul li {
+        margin-bottom: 7px;
+    }
+
+    .footer-links ul li a {
+        font-size: 11px;
+    }
+
+    .app-download {
+        width: 100%;
+        padding: 20px 12px;
+        margin-top: 10px;
+    }
+
+    .app-download h2 {
+        font-size: 21px;
+    }
+
+    .app-download p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .app-buttons {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .app-buttons img {
+        width: 110px;
+    }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+   480px
+======================================== */
+
+@media (max-width: 480px) {
+
+    /* Header */
+
+    .logo-part h4 {
+        font-size: 15px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu li a {
+        font-size: 10px;
+    }
+
+
+    /* Banner */
+
+    .banner-content h1 {
+        font-size: 26px;
+    }
+
+    .banner-content p {
+        font-size: 13px;
+    }
+
+
+    /* Search */
+
+    .search-box {
+        padding: 12px;
+    }
+
+    .search-tabs button {
+        font-size: 11px;
+    }
+
+
+    /* Services */
+
+    .services-section h2,
+    .category-section h2,
+    .property-section h2,
+    .agents-section h2,
+    .partners-section h2 {
+        font-size: 22px;
+    }
+
+    .service-card {
+        padding: 15px;
+    }
+
+
+    /* About */
+
+    .about-content h2 {
+        font-size: 22px;
+    }
+
+
+    /* Property */
+
+    .property-card h3 {
+        font-size: 15px;
+    }
+
+    .property-card .price {
+        font-size: 20px;
+    }
+
+
+    /* Calculate */
+
+    .calculate-content h2 {
+        font-size: 22px;
+    }
+
+
+    /* Projects */
+
+    .project-section h2 {
+        font-size: 22px;
+    }
+
+
+    /* Agents */
+
+    .agent-card img {
+        width: 85px;
+        height: 85px;
+    }
+
+
+    /* Sell Property */
+
+    .sell-property h2 {
+        font-size: 22px;
+    }
+
+
+    /* Footer */
+
+    .footer-links h4 {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .footer-links ul li a {
+        font-size: 10px;
+    }
+
+    .app-download h2 {
+        font-size: 18px;
+    }
+
+    .app-download p {
+        font-size: 11px;
+    }
+
+    .app-buttons img {
+        width: 100px;
+    }
+
+}
+
+
+/* ========================================
+   EXTRA SMALL MOBILE
+   360px
+======================================== */
+
+@media (max-width: 360px) {
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* Header */
+
+    .logo-part h4 {
+        font-size: 14px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu li a {
+        font-size: 9px;
+    }
+
+
+    /* Banner */
+
+    .banner-content h1 {
+        font-size: 23px;
+    }
+
+
+    /* Section Headings */
+
+    .services-section h2,
+    .category-section h2,
+    .property-section h2,
+    .agents-section h2,
+    .partners-section h2 {
+        font-size: 20px;
+    }
+
+
+    /* Footer */
+
+    .footer-links h4 {
+        font-size: 8px;
+    }
+
+    .footer-links ul li a {
+        font-size: 9px;
+    }
+
+    .app-download h2 {
+        font-size: 16px;
+    }
+
+    .app-buttons img {
+        width: 90px;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE CSS END
+======================================== */

@@ -1,0 +1,1365 @@
+/* all common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+
+   margin: 0;
+   padding: 0;
+
+}
+
+a{
+
+  text-decoration: none;
+
+}
+ul,ol{
+
+  list-style-type: none;
+
+}
+/* all common css end  */
+
+/* header section style start */
+
+.header-part {
+    background-color: #ffffff;
+    padding: 25px 0;
+}
+
+
+/* Logo Part */
+
+.logo-part {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-part h4 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #10283c;
+    margin: 0;
+}
+
+.logo-part h4 i {
+    color: #399df5;
+}
+
+.logo-part h4 span {
+    color: #399df5;
+}
+
+
+/* Country Button */
+
+.country-btn {
+    background-color: #eeeeee;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* Menu Part */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+/* Header Right */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 18px;
+}
+
+.header-right i {
+    font-size: 19px;
+    color: #10283c;
+}
+
+.header-right button {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+/* header section style end */
+
+/* banner style start*/
+
+.banner-part {
+    padding: 30px 0;
+}
+
+.banner-box {
+    background-color: #d6eaff;
+    background-image: repeating-linear-gradient(
+        90deg,
+        rgba(255,255,255,0.15) 0px,
+        rgba(255,255,255,0.15) 70px,
+        transparent 70px,
+        transparent 140px
+    );
+
+    border-radius: 15px;
+    padding: 70px 40px 50px;
+
+    position: relative;
+    overflow: hidden;
+
+    min-height: 500px;
+}
+
+
+/* Banner Text */
+
+.banner-text {
+    position: relative;
+    z-index: 2;
+}
+
+.banner-text h1 {
+    font-size: 46px;
+    font-weight: bold;
+    color: #10283c;
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+}
+
+.banner-text p {
+    font-size: 20px;
+    font-weight: 600;
+    color: #10283c;
+    line-height: 1.5;
+}
+
+
+/* Banner Image */
+
+.banner-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 55%;
+    height: 100%;
+}
+
+.banner-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+
+/* Search Box */
+
+.search-box {
+    background-color: rgba(255, 255, 255, 0.88);
+
+    border-radius: 12px;
+
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    bottom: 50px;
+
+    z-index: 3;
+}
+
+
+/* Search Menu */
+
+.search-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 25px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.search-menu a {
+    text-decoration: none;
+    color: #999999;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.search-menu a:first-child {
+    color: #333333;
+}
+
+.free-ad {
+    position: relative;
+}
+
+.free-ad span {
+    background-color: #ff5148;
+    color: #ffffff;
+
+    font-size: 9px;
+    padding: 3px 7px;
+
+    border-radius: 10px;
+
+    position: absolute;
+    top: -15px;
+    left: 0;
+}
+
+
+/* Search Options */
+
+.search-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 25px;
+    gap: 15px;
+}
+
+
+/* Location and Property */
+
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 15px;
+    color: #333333;
+
+    white-space: nowrap;
+}
+
+.search-item i:first-child {
+    color: #399df5;
+    font-size: 18px;
+}
+
+.search-item i:last-child {
+    font-size: 12px;
+}
+
+
+/* Price */
+
+.price-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 15px;
+    color: #333333;
+}
+
+.price-range {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.price-range span {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.price-range input {
+    width: 150px;
+    accent-color: #399df5;
+}
+
+
+/* Icon Buttons */
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #d9edff;
+    color: #10283c;
+
+    font-size: 18px;
+}
+
+
+/* Search Button */
+
+.search-btn {
+    background-color: #10283c;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 13px 20px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+.search-btn i {
+    margin-right: 5px;
+}
+
+/* banner style end */
+
+
+/* Services Part Start */
+
+.services-part {
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+
+/* Section Heading */
+
+.services-part h2 {
+    text-align: center;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin-bottom: 30px;
+}
+
+
+/* Service Card */
+
+.service-card {
+    background-color: #ffffff;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+
+    padding: 25px 15px;
+
+    height: 180px;
+}
+
+
+/* Service Icon */
+
+.service-icon {
+    margin-bottom: 15px;
+}
+
+.service-icon i {
+    font-size: 45px;
+    color: #399df5;
+}
+
+
+/* Card Heading */
+
+.service-card h4 {
+    font-size: 16px;
+    font-weight: bold;
+
+    color: #333333;
+
+    margin-bottom: 8px;
+}
+
+
+/* Card Description */
+
+.service-card p {
+    font-size: 14px;
+    color: #666666;
+
+    line-height: 1.3;
+
+    margin: 0;
+}
+
+
+/* Property Owner Button */
+
+.property-owner {
+    background-color: #10283c;
+    color: #ffffff;
+
+    width: fit-content;
+
+    margin: 28px auto 0;
+    padding: 12px 15px;
+
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.property-owner p {
+    font-size: 15px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin: 0;
+}
+
+.property-owner strong {
+    color: #ffffff;
+    margin-left: 5px;
+}
+
+.property-owner span {
+    font-size: 20px;
+}
+
+/* Services Part End */
+
+
+
+/* About Part Start */
+
+.about-part {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+
+/* About Image */
+
+.about-image {
+    text-align: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+
+/* About Content */
+
+.about-content {
+    padding-left: 20px;
+}
+
+.about-content h2 {
+    font-size: 63px;
+    font-weight: normal;
+
+    color: #10283c;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+
+/* About List */
+
+.about-content ul {
+    list-style-type: square;
+
+    padding-left: 15px;
+
+    margin-bottom: 25px;
+}
+
+.about-content ul li {
+    font-size: 14px;
+    color: #333333;
+
+    margin-bottom: 8px;
+
+    line-height: 1.4;
+}
+
+
+/* Learn More Button */
+
+.learn-btn {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #399df5;
+    background-color: #ffffff;
+
+    border: 1px solid #399df5;
+    border-radius: 4px;
+
+    padding: 8px 12px;
+
+    font-size: 14px;
+}
+
+.learn-btn i {
+    margin-left: 5px;
+}
+
+/* About Part End */
+
+
+
+/* Properties Part Start */
+
+.properties-part {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+
+/* Heading */
+
+.properties-part h2 {
+    text-align: center;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin-bottom: 25px;
+}
+
+
+/* Property Card */
+
+.property-card {
+    background-color: #ffffff;
+    margin-bottom: 20px;
+}
+
+
+/* Property Image */
+
+.property-card img {
+    width: 100%;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    display: block;
+}
+
+
+/* Property Info */
+
+.property-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 5px;
+}
+
+
+/* Property Number */
+
+.property-info h3 {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin: 0;
+}
+
+
+/* Property Name */
+
+.property-info h4 {
+    font-size: 14px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    margin: 0;
+}
+
+
+/* Arrow Button */
+
+.property-arrow {
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid #10283c;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #10283c;
+    text-decoration: none;
+
+    font-size: 20px;
+}
+
+/* Properties Part End */
+
+
+/* Calculate Part Start */
+
+.calculate-part {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+
+/* Calculate Content */
+
+.calculate-content {
+    padding: 20px 0;
+}
+
+.calculate-content h2 {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.calculate-content p {
+    font-size: 14px;
+    color: #444444;
+
+    line-height: 1.5;
+
+    margin-bottom: 25px;
+}
+
+
+/* Calculate Button */
+
+.calculate-btn {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #399df5;
+    background-color: #ffffff;
+
+    border: 1px solid #399df5;
+    border-radius: 4px;
+
+    padding: 8px 15px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.calculate-btn i {
+    margin-left: 5px;
+}
+
+
+/* Calculate Image */
+
+.calculate-image {
+    text-align: center;
+}
+
+.calculate-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+
+    display: inline-block;
+}
+
+/* Calculate Part End */
+
+
+
+/* Best Deals Part Start */
+
+.deals-part {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+
+/* Section Heading */
+
+.deals-part h2 {
+    text-align: center;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    margin-bottom: 25px;
+}
+
+
+/* Deals Card */
+
+.deals-card {
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    margin-bottom: 20px;
+}
+
+
+/* Deals Image */
+
+.deals-image {
+    position: relative;
+}
+
+.deals-image img {
+    width: 100%;
+    height: 175px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* Sale and Rent Label */
+
+.deal-label {
+    background-color: #ffffff;
+    color: #ff6347;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    padding: 5px 18px;
+
+    border-radius: 4px;
+
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+
+    transform: translateX(-50%);
+}
+
+
+/* Deals Information */
+
+.deals-info {
+    padding: 25px 15px 15px;
+}
+
+
+/* Property Title */
+
+.deals-info h4 {
+    font-size: 15px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    margin-bottom: 8px;
+}
+
+
+/* Property Address */
+
+.deals-info p {
+    font-size: 13px;
+    color: #777777;
+
+    margin-bottom: 12px;
+
+    white-space: nowrap;
+}
+
+
+/* Property Price */
+
+.deals-info h3 {
+    font-size: 23px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin-bottom: 12px;
+}
+
+
+/* Deals Icons */
+
+.deals-icons {
+    border-top: 1px solid #eeeeee;
+
+    padding-top: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.deals-icons span {
+    font-size: 14px;
+    color: #bbbbbb;
+}
+
+.deals-icons i {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+/* Best Deals Part End */
+
+
+/* Projects Part Start */
+
+.projects-part {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+
+/* Section Heading */
+
+.projects-part h2 {
+    font-size: 26px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin-bottom: 20px;
+}
+
+
+/* Project Card */
+
+.project-card {
+    margin-bottom: 25px;
+}
+
+.project-card h4 {
+    font-size: 16px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    margin-bottom: 8px;
+}
+
+
+/* Project Rating */
+
+.project-rating {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 5px;
+
+    font-size: 12px;
+    color: #333333;
+
+    margin-bottom: 12px;
+}
+
+.project-rating .star {
+    color: #ffc400;
+    font-size: 16px;
+}
+
+.project-rating strong {
+    color: #10283c;
+}
+
+.project-rating .review {
+    color: #999999;
+}
+
+.project-rating .dot {
+    color: #999999;
+}
+
+
+/* Project Images */
+
+.project-images {
+    display: flex;
+    gap: 15px;
+
+    margin-bottom: 15px;
+}
+
+.project-images img {
+    width: 50%;
+    height: 100px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+/* Project Description */
+
+.project-card p {
+    font-size: 13px;
+    color: #444444;
+
+    line-height: 1.4;
+
+    margin-bottom: 18px;
+}
+
+
+/* Advertisement Card */
+
+.project-ad {
+    background-color: #10283c;
+
+    border-radius: 12px;
+
+    height: 365px;
+
+    padding: 25px 20px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Advertisement Heading */
+
+.project-ad h3 {
+    font-size: 20px;
+    font-weight: bold;
+
+    color: #ffffff;
+
+    line-height: 1.2;
+
+    margin-bottom: 12px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Advertisement Button */
+
+.project-ad-btn {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #ffffff;
+    background-color: transparent;
+
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+
+    padding: 7px 12px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Advertisement Image */
+
+.project-ad img {
+    width: 100%;
+    height: 330px;
+
+    object-fit: cover;
+    object-position: top;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    border-top-left-radius: 100px;
+}
+
+/* Projects Part End */
+
+
+/* Agents Part Start */
+
+.agents-part {
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+
+/* Section Heading */
+
+.agents-part h2 {
+    text-align: center;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin-bottom: 35px;
+}
+
+
+/* Agent Card */
+
+.agent-card {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* Agent Image */
+
+.agent-card img {
+    width: 100px;
+    height: 100px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    margin-bottom: 15px;
+}
+
+
+/* Agent Name */
+
+.agent-card h4 {
+    font-size: 16px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    margin-bottom: 8px;
+}
+
+
+/* Agent Company */
+
+.agent-card p {
+    font-size: 13px;
+    color: #777777;
+
+    margin-bottom: 30px;
+}
+
+
+/* Social Icons */
+
+.agent-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+}
+
+.agent-social a {
+    color: #399df5;
+
+    font-size: 17px;
+
+    text-decoration: none;
+}
+
+/* Agents Part End */
+
+
+/* Sell Property Part Start */
+
+.sell-property {
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+
+/* Main Box */
+
+.sell-box {
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+    border-radius: 15px;
+
+    padding: 30px 45px;
+}
+
+
+/* Left Content */
+
+.sell-content h2 {
+    font-size: 26px;
+    font-weight: bold;
+
+    color: #10283c;
+
+    margin-bottom: 5px;
+}
+
+.sell-content p {
+    font-size: 14px;
+    color: #10283c;
+
+    margin-bottom: 25px;
+}
+
+
+/* Sell Button */
+
+.sell-btn {
+    display: inline-block;
+
+    background-color: #399df5;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    padding: 9px 12px;
+
+    border-radius: 4px;
+}
+
+.sell-btn i {
+    font-size: 12px;
+    margin-left: 3px;
+}
+
+
+/* Right Image */
+
+.sell-image {
+    text-align: center;
+}
+
+.sell-image img {
+    width: 100%;
+    max-width: 300px;
+
+    height: auto;
+
+    display: inline-block;
+}
+
+/* Sell Property Part End */
+
+
+/* Partners Part Start */
+
+.partners-part {
+    padding: 35px 0;
+    background-color: #ffffff;
+}
+
+
+/* Heading */
+
+.partners-part h2 {
+    text-align: center;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #399df5;
+
+    margin-bottom: 30px;
+}
+
+
+/* Partner Logo */
+
+.partner-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 60px;
+
+    margin-bottom: 15px;
+}
+
+.partner-logo img {
+    max-width: 100%;
+    max-height: 45px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* Partners Part End */
+
+
+/* Footer Part Start */
+
+.footer-part {
+    background-color: #082337;
+
+    padding: 45px 0 0;
+
+    color: #ffffff;
+}
+
+
+/* Footer Links */
+
+.footer-links {
+    margin-bottom: 30px;
+}
+
+.footer-links h4 {
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    color: #399df5;
+
+    margin-bottom: 18px;
+}
+
+
+/* Footer List */
+
+.footer-links ul {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+
+    color: #ffffff;
+
+    font-size: 12px;
+}
+
+.footer-links ul li a:hover {
+    color: #399df5;
+}
+
+
+/* App Download Box */
+
+.app-download {
+    background-color: #103b59;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    padding: 20px 15px;
+
+    width: 85%;
+
+    margin: 15px auto 0;
+}
+
+
+/* App Heading */
+
+.app-download h2 {
+    font-size: 25px;
+    font-weight: bold;
+
+    color: #ffffff;
+
+    margin-bottom: 5px;
+}
+
+
+/* App Description */
+
+.app-download p {
+    font-size: 13px;
+    color: #ffffff;
+
+    margin-bottom: 12px;
+}
+
+
+/* App Buttons */
+
+.app-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.app-buttons img {
+    width: 120px;
+    height: auto;
+
+    display: block;
+}
+
+/* Footer Part End */
+
